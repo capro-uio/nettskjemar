@@ -39,6 +39,7 @@ Suggests:
     withr
 VignetteBuilder: 
     knitr
+Config/Needs/website: capro-uio/capro.pkgdown
 Encoding: UTF-8
 Language: en-US
 RoxygenNote: 7.3.2

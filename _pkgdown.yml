@@ -1,10 +1,6 @@
 template:
+  package: capro.pkgdown
   bootstrap: 5
-  bootswatch: darkly
-  bslib:
-    primary: "#CC4C4C"
-    link-color: "#85bfbf"
-    code-bg: "#2A2F36"
 
 reference:
 - title: "Retrieveing data and working with data"
