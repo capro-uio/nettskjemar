@@ -46,7 +46,7 @@ To retrieve an individual submission, use the **submission ID** (a unique identi
 library(nettskjemar)
 
 # Replace with your submission ID
-submission_id <- 27685292
+submission_id <- 48555879
 
 # Get the submission data
 submission <- ns_get_submission(submission_id)

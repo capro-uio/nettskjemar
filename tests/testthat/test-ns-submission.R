@@ -33,7 +33,7 @@ test_that("ns_get_submission_pdf saves PDF to specified path", {
 
   vcr::use_cassette("ns_get_submission_pdf_valid", {
     with_mocked_nettskjema_auth({
-      result <- ns_get_submission_pdf(27685292, temp_path)
+      result <- ns_get_submission_pdf(submission_id, temp_path)
     })
   })
 

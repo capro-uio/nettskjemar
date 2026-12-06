@@ -6,7 +6,8 @@ test_that("ns_get_forms returns data.frame by default", {
   })
 
   expect_is(formslist, "data.frame")
-  expect_equal(nrow(formslist), 1)
+  # how many forms the client can reach is account state, not API shape
+  expect_gte(nrow(formslist), 1)
   expect_equal(ncol(formslist), 14)
   expect_equal(
     names(formslist),
@@ -38,7 +39,7 @@ test_that("ns_get_forms returns raw list when asis = TRUE", {
   })
 
   expect_is(formslist_raw, "list")
-  expect_equal(length(formslist_raw), 1)
+  expect_gte(length(formslist_raw), 1)
   expect_null(names(formslist_raw))
   expect_equal(
     names(formslist_raw[[1]]),

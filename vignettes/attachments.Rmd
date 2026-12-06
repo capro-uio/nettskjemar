@@ -42,7 +42,7 @@ Use `ns_list_submission_attachments()` to retrieve information about the availab
 
 library(nettskjemar)
 # Example: List attachments for a specific submission
-submission_id <- 27685292
+submission_id <- 48555879
 ns_list_submission_attachments(submission_id)
 ```
 

@@ -39,6 +39,7 @@ jobs:
           extra-packages: |
             any::rcmdcheck
             any::knitr
+            ropensci/vcr@ce8d1ce5a7f9afca39933a000da4605c714febc0
           needs: check
 
       - uses: r-lib/actions/check-r-package@v2
