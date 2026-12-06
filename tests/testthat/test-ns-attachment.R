@@ -1,12 +1,14 @@
 test_that("ns_get_attachment saves an attachment file", {
   vcr::use_cassette("ns_get_attachment", {
     temp_file <- withr::local_tempfile(fileext = ".png")
-    with_mocked_nettskjema_auth(
+    with_mocked_nettskjema_auth({
+      attachments <- ns_list_submission_attachments(submission_id)
+      skip_if(nrow(attachments) == 0, "submission has no attachments")
       result <- ns_get_attachment(
-        attachment_id,
+        attachments$answerAttachmentId[[1]],
         path = temp_file
       )
-    )
+    })
   })
 
   expect_s3_class(result, "httr2_response")

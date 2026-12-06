@@ -23,8 +23,7 @@ with_mocked_nettskjema_auth <- function(expr) {
 }
 
 form_id <- 123823
-submission_id <- 27685292
-attachment_id <- 538819
+submission_id <- 48555879
 
 # nolint start
 mock_client_id = "a1b2c3d4-e5f6-7890-abcd-ef1234567890"

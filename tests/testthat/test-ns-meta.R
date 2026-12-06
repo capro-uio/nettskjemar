@@ -12,9 +12,12 @@ test_that("ns_get_meta for valid input", {
     meta$editorsContactEmail,
     "a.m.mowinckel@psykologi.uio.no"
   )
-  expect_false(meta$isOpen)
   expect_true(meta$isCodebookValid)
-  expect_equal(meta$numberOfSubmissions, 3)
+  # isOpen and numberOfSubmissions track the live form rather than the
+  # parsing this test covers, so assert their shape, not today's values.
+  expect_type(meta$isOpen, "logical")
+  expect_type(meta$numberOfSubmissions, "integer")
+  expect_gte(meta$numberOfSubmissions, 1)
 })
 
 test_that("ns_get_meta invalid form_id", {
